@@ -1,0 +1,11 @@
+counters=4
+arrival=1 3
+babies=1 4
+rest=1 3
+setup=1
+per_baby=2
+patience=10
+duration=120
+birth_limit=100
+walk_limit=15
+desk_limit=40
